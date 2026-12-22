@@ -22,15 +22,3 @@ from
     inner JOIN skills_dim ON skills_job_dim.skill_id=skills_dim.skill_id
 ORDER BY salary_year_avg DESC
 
-
-/*
-KEY INSIGHTS :
-
-Python and SQL: Both are the most frequently required skills, appearing in 4 out of 6 postings.
-
-Big Data technologies: Hadoop and Spark appear in 3 postings each.
-
-Cloud and DevOps: AWS, Kubernetes, Docker, Terraform, Ansible, and Chef indicate infrastructure-related requirements in some roles.
-
-Data visualization: Tableau appears in both Senior Data Scientist and Data Scientist roles.
-
