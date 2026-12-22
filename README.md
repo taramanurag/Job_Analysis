@@ -32,6 +32,7 @@ The project focuses on exploring job postings , salary distributions, in-demand 
 
 ### 1. Top Paying Data Analyst jobs
 To identify the highest-paying roles, I filtered data analyst positions by average yearly salary and location, focusing on remote jobs. This query highlights the high paying opportunities in the field.
-![image alt]()
+
+![image alt](https://github.com/taramanurag/Job_Analysis/blob/main/img/project1_sql_op1.png?raw=true)
 
 
