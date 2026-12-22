@@ -9,4 +9,4 @@ INNER JOIN skills_dim AS sd
 WHERE jp.job_title_short = 'Data Analyst' AND salary_year_avg IS NOT NULL
 GROUP BY sd.skill_id
 ORDER BY avg_salary DESC
-LIMIT 25;
+LIMIT 10;
